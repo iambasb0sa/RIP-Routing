@@ -1,6 +1,6 @@
 # Cisco Packet Tracer - RIP Routing
 
-## 📌 Project Overview
+## Project Overview
 
 This project demonstrates the configuration of **RIP (Routing Information Protocol)** using Cisco Packet Tracer.
 
@@ -8,7 +8,7 @@ The network consists of three routers connected through different networks, with
 
 The main objective is to configure RIP routing so that all devices in the different networks can communicate with each other.
 
-## 🌐 Network Topology
+## Network Topology
 
 The topology contains:
 
@@ -37,7 +37,7 @@ The topology contains:
 | 192.168.1.0 | Router2 LAN |
 | 4.0.0.0 | Router0 ↔ Router2 |
 
-## 🔢 IP Addressing
+## IP Addressing
 
 ### Router0
 
@@ -58,7 +58,7 @@ The topology contains:
 - `4.0.0.2`
 - `192.168.1.1`
 
-## ⚙️ Routing Configuration
+## Routing Configuration
 
 RIP is configured on the routers to dynamically exchange routing information between different networks.
 
@@ -84,7 +84,7 @@ RIP routes are identified by:
 R
 ```
 
-## 🧪 Connectivity Testing
+## Connectivity Testing
 
 After configuring RIP, connectivity can be tested using:
 
@@ -94,7 +94,7 @@ ping <destination-ip>
 
 Successful ping results confirm that devices in different networks can communicate through the routers.
 
-## 🎯 Project Objectives
+## Project Objectives
 
 This project was created to practice:
 
@@ -108,14 +108,14 @@ This project was created to practice:
 - Network connectivity testing
 - Basic troubleshooting
 
-## 🛠️ Tools Used
+## Tools Used
 
 - Cisco Packet Tracer
 - Cisco IOS
 - IPv4
 - RIP Version 2
 
-## 📁 Project File
+## Project File
 
 The complete Packet Tracer project is available in:
 
